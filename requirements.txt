@@ -1,0 +1,14 @@
+# Optional local ML dependencies for higher-quality TTS & exact word timestamps.
+# Even WITHOUT these installed, the pipeline works using Windows built-in TTS
+# and proportional word-timing fallback.
+#
+# Install with Python 3.12:
+#   py -3.12 -m pip install -r requirements.txt
+
+# Exact word-level timestamps for captions (fast on CPU/GTX 1060)
+faster-whisper>=1.0.3
+
+# Optional high-quality local TTS (Kokoro ONNX)
+# Requires downloading kokoro-v1.0.onnx and voices-v1.0.bin into assets/models/
+# kokoro-onnx>=0.4.0
+# soundfile>=0.12.1

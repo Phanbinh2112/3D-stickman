@@ -1,0 +1,17 @@
+# Rebuilt with `npm install`
+node_modules/
+
+# Kokoro voice files: 310 MB is over GitHub's 100 MB limit. Get both files again from
+# https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+assets/models/
+
+# Finished videos and test pictures
+out/
+*.mp4
+
+# Temporary and private files
+.tmp/
+__pycache__/
+*.pyc
+.env*
+.claude/settings.local.json
